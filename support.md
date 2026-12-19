@@ -1,6 +1,6 @@
 # Support
 
-Need help with Tennis IQ, or want to report a problem?
+Need help with Mini Break, or want to report a problem?
 
 - Email: **[tennisiqnews@gmail.com](mailto:tennisiqnews@gmail.com)**
 - Please include your device model, iOS version, and the app version shown in Settings.
