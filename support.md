@@ -2,7 +2,7 @@
 
 Need help with Mini Break, or want to report a problem?
 
-- Email: **[tennisiqnews@gmail.com](mailto:tennisiqnews@gmail.com)**
+- Email: **[tennisminibreak@gmail.com](mailto:tennisminibreak@gmail.com)**
 - Please include your device model, iOS version, and the app version shown in Settings.
 
 ## Deleting your account

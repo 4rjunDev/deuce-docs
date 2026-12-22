@@ -40,4 +40,4 @@ We may update these terms or discontinue the app at any time. Continued use afte
 
 ## Contact
 
-Questions about these terms: **[tennisiqnews@gmail.com](mailto:tennisiqnews@gmail.com)**
+Questions about these terms: **[tennisminibreak@gmail.com](mailto:tennisminibreak@gmail.com)**
