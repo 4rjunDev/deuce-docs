@@ -26,7 +26,7 @@ We use the information above only to operate the app: to sign you in, show your 
 
 ## Sharing
 
-We do not sell your information. We share it only with **Supabase**, which hosts our database and authentication, and with **Apple's push notification service** to deliver notifications you have allowed. We may also disclose information if required by law.
+We do not sell your information. We share it only with **Supabase**, which hosts our database and authentication, and with **Apple's push notification service** to deliver notifications you have allowed. If you upload a profile photo, the photo itself (with no name, email or other account details) is sent to **OpenAI's moderation service**, which checks it for nudity and violence before other players can see it. We may also disclose information if required by law.
 
 ## Retention and deletion
 

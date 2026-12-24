@@ -20,7 +20,9 @@ We may reset scores, remove badges, or suspend accounts that violate these terms
 
 ## Community safety
 
-You can report a profile or block another player from their profile page. We review reports and may edit or remove usernames and bios, reset scores, or suspend accounts that break these terms.
+Usernames and bios are checked automatically for offensive language and for names that could be mistaken for the app or its staff. A new profile photo is checked before other players can see it, first automatically and, when that check is unsure, by a person. It may be declined.
+
+You can report a profile or block another player from their profile page. We review reports and may edit or remove usernames, bios and profile pictures, reset scores, or suspend accounts that break these terms.
 
 ## Leaderboards and badges
 
